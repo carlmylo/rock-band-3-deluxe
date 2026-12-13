@@ -335,6 +335,12 @@
 (prefab_teto_base "[Vocaloid] Kasane Teto")
 (prefab_luka "[Vocaloid] Megurine Luka")
 
+;dekopinn
+(prefab_fn_selene "[FN] Selene")
+(prefab_fn_joni_sunset_red "[FN] Joni (Summer)")
+(prefab_fn_helsie_sand_witch "[FN] Helsie (Sand Witch)")
+(prefab_fn_helsie_beachy "[FN] Helsie (Beachy)")
+
 ; Misc
 (prefab_coco_hector "[Coco] Héctor Rivera")
 (prefab_cube "[Blender] The Cube")
