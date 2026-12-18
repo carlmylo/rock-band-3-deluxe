@@ -326,13 +326,16 @@
 (prefab_fn_laufey "[FF] Lover Girl Laufey")
 (prefab_fn_roan "[FF] Roan of Arc")
 (prefab_lisa "[FF] LISA")
-(prefab_madison "[FN] Madison")
 (prefab_satindress "[FN] Madison (Satin)")
 (prefab_tokisaki "[DateALive] Kurumi Tokisaki")
 
 ;ihatecompvir
 (prefab_teto_base "[Vocaloid] Kasane Teto")
 (prefab_luka "[Vocaloid] Megurine Luka")
+(prefab_fn_monika "[DDLC] Monika")
+(prefab_fn_natsuki "[DDLC] Natsuki")
+(prefab_fn_sayori "[DDLC] Sayori")
+(prefab_fn_yuri "[DDLC] Yuri")
 
 ;dekopinn
 (prefab_fn_selene "[FN] Selene")
